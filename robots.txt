@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liamfreaney.com/sitemap.xml
