@@ -44,3 +44,5 @@ time { color: var(--muted); font-size: 0.86em; white-space: nowrap; margin-left:
   time { display: block; margin-left: 0; }
 }
 @media print { body { background: #fff; color: #000; } a { color: #000; } }
+.portrait { display: block; width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin: 0 0 1.4rem; }
+.bio { margin: 0 0 1rem; }
