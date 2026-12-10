@@ -46,3 +46,14 @@ time { color: var(--muted); font-size: 0.86em; white-space: nowrap; margin-left:
 @media print { body { background: #fff; color: #000; } a { color: #000; } }
 .portrait { display: block; width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin: 0 0 1.4rem; }
 .bio { margin: 0 0 1rem; }
+/* cv.html and work.html */
+.where { color: var(--muted); font-size: 0.86em; margin-left: 0.3em; }
+.cv ul { margin: 0.35rem 0 0; padding-left: 1.2rem; }
+.cv li { margin: 0.4rem 0; }
+.cv p { margin: 0 0 0.8rem; }
+.entry { margin-top: 1.3rem; }
+.entry p { margin: 0; }
+.entry-head, .entry-sub { display: flex; justify-content: space-between; gap: 0.2rem 1rem; flex-wrap: wrap; }
+.entry .where { margin-left: 0; }
+.when { color: var(--muted); font-size: 0.86em; white-space: nowrap; }
+.updated { margin-top: 3rem; font-size: 0.86em; }
